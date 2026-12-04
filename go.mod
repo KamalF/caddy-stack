@@ -5,7 +5,7 @@ go 1.26.1
 require (
 	github.com/caddy-dns/ovh v1.1.0
 	github.com/caddyserver/caddy/v2 v2.11.9
-	github.com/hslatman/caddy-crowdsec-bouncer v0.15.0
+	github.com/hslatman/caddy-crowdsec-bouncer v0.15.1
 	github.com/lucaslorentz/caddy-docker-proxy/v2 v2.13.1
 )
 
